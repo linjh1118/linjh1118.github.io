@@ -25,7 +25,7 @@ To complement my academic pursuits, I have gained valuable industry experience t
 Looking ahead, I am committed to further exploring the intersection of theoretical advancements and practical applications in the field of NLP. I am always open to collaboration and eager to engage with like-minded researchers and professionals. If you share similar interests or have any opportunities for collaboration, please feel free to reach out!
 
 # 🔥 Publications
-- *2026.12*: &nbsp;🎉 2✌️ papers accepted to ⭐️*ICLR 2027*⭐️: **HeRPO** & **PureVision**! Who’s up for a taco crawl in California? 🌮
+- *2026.12*: &nbsp;🎉 2✌️ papers accepted to ⭐️*ICLR 2027*⭐️: **PureVision** & **HeRPO**! Who’s up for a taco crawl in California? 🌮
 - *2026.11*: &nbsp;🎉 1☝️ paper accepted to ⭐️*AAAI 2027*⭐️: **CF-MoE**! Let’s grab some poutine in Montréal! 🍟
 - *2026.10*: &nbsp;🎉 2✌️ papers accepted to ⭐️*NeurIPS 2026*⭐️: **EasyLens** & **REAL-MED**! Anyone up for hand-feeding kangaroos in Sydney? 🦘
 - *2026.08*: &nbsp;🎉 5👋 papers accepted to ⭐️*EMNLP 2026*⭐️! Join me for a sunset stroll along the Danube in Budapest! 🌅
