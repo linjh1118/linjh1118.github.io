@@ -27,7 +27,7 @@ Looking ahead, I am committed to further exploring the intersection of theoretic
 # 🔥 Publications
 - *2026.12*: &nbsp;🎉 2✌️ papers accepted to ⭐️*ICLR 2027*⭐️: **HeRPO** & **PureVision**! Who’s up for a taco crawl in California? 🌮
 - *2026.11*: &nbsp;🎉 1☝️ paper accepted to ⭐️*AAAI 2027*⭐️: **CF-MoE**! Let’s grab some poutine in Montréal! 🍟
-- *2026.10*: &nbsp;🎉 2✌️ papers accepted to ⭐️*NeurIPS 2026*⭐️: **EasyLens** & **REAL-MED**! Anyone up for hand-feeding kangaroos at Featherdale in Sydney? 🦘
+- *2026.10*: &nbsp;🎉 2✌️ papers accepted to ⭐️*NeurIPS 2026*⭐️: **EasyLens** & **REAL-MED**! Feed kangaroos in Sydney? 🦘
 - *2026.08*: &nbsp;🎉 5👋 papers accepted to ⭐️*EMNLP 2026*⭐️! Join me for a sunset stroll along the Danube in Budapest! 🌅
 - *2026.08*: &nbsp;📚 Survey *"From Issues to Learning Signals: A Survey of Data for Coding Agents"* released, covering benchmarks, task–environment–verifier synthesis, trajectory pruning, and coding-agent post-training. [[Project Page]](/coding-agent-data/) [[PDF]](/coding-agent-data/assets/coding_agent_data_survey.pdf)
 - *2026.02*: &nbsp;🎉🎉 Paper *"MedXIAOHE: A Comprehensive Recipe for Building Medical MLLMs"* release! SOTA across diverse medical benchmarks, surpassing leading closed-source systems.
