@@ -31,7 +31,7 @@ On a personal note, I’m a big fan of Taylor Swift and Elon Musk.
 - *2026.08*: &nbsp;🎉 5👋 papers accepted to ⭐️*EMNLP 2026*⭐️! Join me for a sunset stroll along the Danube in Budapest! 🌅
 - *2026.08*: &nbsp;📚 Survey *"From Issues to Learning Signals: A Survey of Data for Coding Agents"* released, covering benchmarks, task–environment–verifier synthesis, trajectory pruning, and coding-agent post-training. [[Project Page]](/coding-agent-data/) [[PDF]](/coding-agent-data/assets/coding_agent_data_survey.pdf)
 - *2026.02*: &nbsp;🎉🎉 Paper *"MedXIAOHE: A Comprehensive Recipe for Building Medical MLLMs"* release! SOTA across diverse medical benchmarks, surpassing leading closed-source systems.
-- *2026.05*: &nbsp;🎉🎉 Papers *"GTPO and GRPO-S: Token and Sequence-Level Reward Shaping with Policy Entropy"* & *"Group-wise Data Ordering: Enhancing Instruction Tuning of Large Language Models via Embedding Proximity"* Accepted by ⭐️*ICML 2026*⭐️.
+- *2026.05*: &nbsp;🎉 2✌️ papers accepted to ⭐️*ICML 2026*⭐️: **GTPO and GRPO-S** & **Group-wise Data Ordering**!
 - *2026.04*: &nbsp;🎉🎉 Paper *"DeepMed: Building a Medical DeepResearch Agent via Multi-hop Med-Search Data and Turn-Controlled Agentic Training & Inference"* Accepted by ⭐️*ACL 2026 Findings*⭐️.
 - *2026.01*: &nbsp;🎉🎉 Paper *"Cycle‑Align: Leveraging Circular Alignment to Optimize LLM Understanding of Collaborative Signals"* Accepted by ⭐️DSAFAA 2026⭐️.
 - *2025.11*: &nbsp;🎉🎉 Paper *"VCGD: Visual Clue Guided Decoding with Caption Model for Mitigating Hallucination in Multimodal Large Language Models"* Accepted by ⭐️AAAI 2026⭐️.
