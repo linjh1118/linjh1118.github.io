@@ -39,7 +39,7 @@ On a personal note, I’m a big fan of Taylor Swift and Elon Musk.
 - *2025.07*: &nbsp;🎉🎉 Paper *"GLM-4.5V and GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning"* release! GLM-4.5V: 41 SOTA in 42 multimodal benchmarks.
 - *2024.11*: &nbsp;🎉🎉 Paper *"RRHF-V: Ranking Responses to Mitigate Hallucinations in Multimodal Large Language Models with Human Feedback"* Accepted by ⭐️*COLING 2025*⭐️, 「meet you in Abu Dhabi, UAE」.
 - *2024.04*: &nbsp;🎉🎉 Paper *"SALMON: A Structure-Aware Language Model with logicality and densification strategy for Temporal Knowledge Graph Reasoning"* Accepted by ⭐️*EMNLP 2024*⭐️, 「meet you in Miami, USA」. 「Tsinghua CCF-A 类会议」
-- *2023.09*: &nbsp;🎉🎉 Paper "Joint framework for tensor decomposition-based temporal knowledge graph completion" Accepted by *Information Science 2024*. 「CCF-B 中科院1区TOP IF=8.1」
+- *2023.09*: &nbsp;🎉🎉 Paper "Joint framework for tensor decomposition-based temporal knowledge graph completion" Accepted by *Information Science 2024*. 「CCF-B 中科院1区TOP IF=8.1」 🏆 In 2024, I received the **Best Researcher Award** at the International Research Data Analysis Excellence Awards for this work.
 
 # 🎖 Honors and Awards
 - *2025.10* 🥇***1st Place***🥇 in the **[NeurIPS 2025 CURE-Bench Competition](https://www.kaggle.com/competitions/cure-bench/overview)** — Medical clinical reasoning benchmark. Poster at NeurIPS 2025. [[Poster]](https://curebench.ai/)
