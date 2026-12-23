@@ -16,13 +16,13 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-Hello! My name is JinghaoLin(林景豪), and I am currently pursuing my Master's degree in Natural Language Processing at the Department of Computer Science and Engineering, Northeastern University. (2022.09 - 2025.06). Prior to this, I completed my Bachelor's degree in Applied Physics at Jilin University (2018.09 - 2022.06).
+Hi! I’m **Jinghao Lin (林景豪)**. I received my Bachelor’s degree in Theoretical Physics from Jilin University and my Master’s degree in Artificial Intelligence from Northeastern University.
 
-During my academic journey, I have had the opportunity to contribute to several notable projects. One of my papers, "SALMON: A Structure-Aware Language Model with Logicality and Densification Strategy for Temporal Knowledge Graph Reasoning," has been accepted by EMNLP 2024, and I am excited to present it in Miami, USA. Another project, "Joint Framework for Tensor Decomposition-Based Temporal Knowledge Graph Completion," was published in Information Science 2024. This work received recognition with the Best Researcher Award at the International Research Data Analysis Excellence Awards.
+I have gained industry and research experience at Baidu, ByteDance, Microsoft Research Asia (MSRA), TeleAI, Tencent, and Zhipu AI (GLM Team).
 
-To complement my academic pursuits, I have gained valuable industry experience through internships. I have worked with the ERNIE-APP Team at Baidu (January - May 2024), the Muse-LM Team at Tencent Lyra Lab (June - October 2024), and I am currently interning with the GLM-v Team at Zhipu AI (October 2024 - present). These experiences have not only enhanced my technical skills but also provided insights into real-world applications of NLP technologies.
+My research interests include **Multimodal Reasoning, AI Agents, and Reinforcement Learning**. I’m always open to research discussions and collaborations.
 
-Looking ahead, I am committed to further exploring the intersection of theoretical advancements and practical applications in the field of NLP. I am always open to collaboration and eager to engage with like-minded researchers and professionals. If you share similar interests or have any opportunities for collaboration, please feel free to reach out!
+On a personal note, I’m a big fan of Taylor Swift and Elon Musk.
 
 # 🔥 Publications
 - *2026.12*: &nbsp;🎉 2✌️ papers accepted to ⭐️*ICLR 2027*⭐️: **PureVision** & **HeRPO**! Who’s up for a taco crawl in California? 🌮
